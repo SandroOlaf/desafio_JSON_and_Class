@@ -1,0 +1,20 @@
+[
+  {
+    "marca": "Yaris",
+    "ano": 2026,
+    "gasolina": 90,
+    "partida": false
+  },
+  {
+    "marca": "Corolla",
+    "ano": 2023,
+    "gasolina": 50,
+    "partida": false
+  },
+  {
+    "marca": "Mercedes Benz",
+    "ano": 2021,
+    "gasolina": 0,
+    "partida": false
+  }
+]
